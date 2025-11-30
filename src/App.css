@@ -1,38 +1,99 @@
 .App {
-  text-align: center;
+	text-align: center;
+	background-color: var(--card-bg);
+	padding: 2.5rem 2rem;
+	border-radius: var(--radius);
+	box-shadow: var(--shadow);
+	max-width: 400px;
+	width: 90%;
+	margin: 2rem auto;
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+	font-size: 1.5rem;
+	margin-top: 0;
+	margin-bottom: 2rem;
+	color: var(--text-main);
+	font-weight: 700;
+	letter-spacing: -0.5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* User Info Styles */
+.userInfo {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: 2rem;
+	width: 100%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.userInfo img {
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	object-fit: cover;
+	margin-bottom: 1rem;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+	border: 3px solid var(--bg-color);
 }
 
-.App-link {
-  color: #61dafb;
+.userInfo p {
+	font-size: 1.125rem;
+	font-weight: 600;
+	margin: 0;
+	color: var(--text-main);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Button Styles */
+.btn {
+	border: none;
+	padding: 12px 24px;
+	font-size: 1rem;
+	border-radius: 50px; /* Pill shape */
+	cursor: pointer;
+	transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+	width: 100%;
+	max-width: 280px;
+	font-weight: 600;
+	font-family: inherit;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+}
+
+.btn:active {
+	transform: scale(0.96);
+}
+
+.btn p {
+	margin: 0;
+}
+
+.sign-in-btn {
+	background-color: var(--primary-color);
+	color: white;
+	box-shadow: 0 4px 12px rgba(66, 133, 244, 0.3);
+}
+
+.sign-in-btn:hover {
+	background-color: var(--primary-hover);
+	box-shadow: 0 6px 16px rgba(66, 133, 244, 0.4);
+	transform: translateY(-1px);
+}
+
+.sign-out-btn {
+	background-color: transparent;
+	color: var(--text-sub);
+	border: 1px solid #e0e0e0;
+}
+
+.sign-out-btn:hover {
+	background-color: #f8f9fa;
+	color: var(--secondary-color);
+	border-color: var(--secondary-color);
 }
